@@ -1,23 +1,9 @@
 {
-  "RLUSDUSDT": {
-    "entry": 1.002,
-    "score": 90,
-    "sent_at": 1795302259.9385092,
-    "strategy": "CONFIRMED TREND",
-    "symbol": "RLUSDUSDT"
-  },
-  "USDCUSDT": {
-    "entry": 1.00187,
-    "score": 89,
-    "sent_at": 1795302260.2247663,
-    "strategy": "CONFIRMED TREND",
-    "symbol": "USDCUSDT"
-  },
-  "UUSDT": {
-    "entry": 1.0008,
-    "score": 76,
-    "sent_at": 1795253888.314663,
+  "ETHUSDT": {
+    "entry": 1711.78,
+    "score": 66,
+    "sent_at": 1796121811.0012105,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "UUSDT"
+    "symbol": "ETHUSDT"
   }
 }
