@@ -1,9 +1,16 @@
 {
   "ETHUSDT": {
-    "entry": 1711.78,
-    "score": 66,
-    "sent_at": 1796121811.0012105,
+    "entry": 1518.08,
+    "score": 67,
+    "sent_at": 1796833521.1919444,
     "strategy": "BOTTOM HUNTER",
     "symbol": "ETHUSDT"
+  },
+  "XRPUSDT": {
+    "entry": 0.8187,
+    "score": 66,
+    "sent_at": 1796833521.600935,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "XRPUSDT"
   }
 }
