@@ -1,23 +1,9 @@
 {
-  "ETHUSDT": {
-    "entry": 1518.08,
-    "score": 67,
-    "sent_at": 1796833521.1919444,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "ETHUSDT"
-  },
-  "XRPUSDT": {
-    "entry": 0.8187,
-    "score": 66,
-    "sent_at": 1796833521.600935,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "XRPUSDT"
-  },
-  "ZECUSDT": {
-    "entry": 793.23,
-    "score": 66,
-    "sent_at": 1796885201.95256,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "ZECUSDT"
+  "FDUSDUSDT": {
+    "entry": 0.9984,
+    "score": 80,
+    "sent_at": 1797536439.0544038,
+    "strategy": "CONFIRMED TREND",
+    "symbol": "FDUSDUSDT"
   }
 }
