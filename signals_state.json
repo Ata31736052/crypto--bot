@@ -1,16 +1,9 @@
 {
-  "FDUSDUSDT": {
-    "entry": 0.9984,
-    "score": 80,
-    "sent_at": 1797536439.0544038,
+  "LISTAUSDT": {
+    "entry": 0.1158,
+    "score": 81,
+    "sent_at": 1797639650.6590872,
     "strategy": "CONFIRMED TREND",
-    "symbol": "FDUSDUSDT"
-  },
-  "UUSDT": {
-    "entry": 1.00114,
-    "score": 76,
-    "sent_at": 1797550342.6771147,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "UUSDT"
+    "symbol": "LISTAUSDT"
   }
 }
