@@ -5,5 +5,12 @@
     "sent_at": 1797639650.6590872,
     "strategy": "CONFIRMED TREND",
     "symbol": "LISTAUSDT"
+  },
+  "NEARUSDT": {
+    "entry": 2.443,
+    "score": 66,
+    "sent_at": 1797660301.8536038,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "NEARUSDT"
   }
 }
