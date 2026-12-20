@@ -1,16 +1,9 @@
 {
-  "LISTAUSDT": {
-    "entry": 0.1158,
-    "score": 81,
-    "sent_at": 1797639650.6590872,
-    "strategy": "CONFIRMED TREND",
-    "symbol": "LISTAUSDT"
-  },
-  "NEARUSDT": {
-    "entry": 2.443,
-    "score": 66,
-    "sent_at": 1797660301.8536038,
+  "RESOLVUSDT": {
+    "entry": 0.01189,
+    "score": 72,
+    "sent_at": 1797782623.755394,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "NEARUSDT"
+    "symbol": "RESOLVUSDT"
   }
 }
