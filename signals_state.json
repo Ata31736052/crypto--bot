@@ -1,4 +1,11 @@
 {
+  "DOGEUSDT": {
+    "entry": 0.04927,
+    "score": 84,
+    "sent_at": 1798009569.3809402,
+    "strategy": "CONFIRMED TREND",
+    "symbol": "DOGEUSDT"
+  },
   "RLUSDUSDT": {
     "entry": 1.0012,
     "score": 77,
@@ -19,5 +26,12 @@
     "sent_at": 1797985300.4618652,
     "strategy": "BOTTOM HUNTER",
     "symbol": "USDCUSDT"
+  },
+  "ZECUSDT": {
+    "entry": 714.6,
+    "score": 66,
+    "sent_at": 1798009569.6725945,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "ZECUSDT"
   }
 }
