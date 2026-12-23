@@ -1,9 +1,23 @@
 {
-  "RESOLVUSDT": {
-    "entry": 0.01189,
-    "score": 72,
-    "sent_at": 1797782623.755394,
+  "RLUSDUSDT": {
+    "entry": 1.0012,
+    "score": 77,
+    "sent_at": 1797985299.9012756,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "RESOLVUSDT"
+    "symbol": "RLUSDUSDT"
+  },
+  "USD1USDT": {
+    "entry": 1.00006,
+    "score": 75,
+    "sent_at": 1797985300.1842358,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "USD1USDT"
+  },
+  "USDCUSDT": {
+    "entry": 1.00101,
+    "score": 75,
+    "sent_at": 1797985300.4618652,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "USDCUSDT"
   }
 }
