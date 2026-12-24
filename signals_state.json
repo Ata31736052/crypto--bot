@@ -13,11 +13,11 @@
     "strategy": "BOTTOM HUNTER",
     "symbol": "SOLUSDT"
   },
-  "ZECUSDT": {
-    "entry": 714.6,
+  "TRXUSDT": {
+    "entry": 0.2867,
     "score": 66,
-    "sent_at": 1798009569.6725945,
+    "sent_at": 1798129327.3468235,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "ZECUSDT"
+    "symbol": "TRXUSDT"
   }
 }
