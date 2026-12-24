@@ -1,31 +1,17 @@
 {
   "DOGEUSDT": {
-    "entry": 0.04927,
-    "score": 84,
-    "sent_at": 1798009569.3809402,
-    "strategy": "CONFIRMED TREND",
+    "entry": 0.04971,
+    "score": 66,
+    "sent_at": 1798075279.761337,
+    "strategy": "BOTTOM HUNTER",
     "symbol": "DOGEUSDT"
   },
-  "RLUSDUSDT": {
-    "entry": 1.0012,
-    "score": 77,
-    "sent_at": 1797985299.9012756,
+  "SOLUSDT": {
+    "entry": 59.11,
+    "score": 69,
+    "sent_at": 1798075279.4629061,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "RLUSDUSDT"
-  },
-  "USD1USDT": {
-    "entry": 1.00006,
-    "score": 75,
-    "sent_at": 1797985300.1842358,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "USD1USDT"
-  },
-  "USDCUSDT": {
-    "entry": 1.00101,
-    "score": 75,
-    "sent_at": 1797985300.4618652,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "USDCUSDT"
+    "symbol": "SOLUSDT"
   },
   "ZECUSDT": {
     "entry": 714.6,
