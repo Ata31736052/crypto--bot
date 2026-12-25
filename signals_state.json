@@ -1,17 +1,10 @@
 {
-  "DOGEUSDT": {
-    "entry": 0.04971,
-    "score": 66,
-    "sent_at": 1798075279.761337,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "DOGEUSDT"
-  },
-  "SOLUSDT": {
-    "entry": 59.11,
-    "score": 69,
-    "sent_at": 1798075279.4629061,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "SOLUSDT"
+  "ARBUSDT": {
+    "entry": 0.1081,
+    "score": 81,
+    "sent_at": 1798165523.3128104,
+    "strategy": "CONFIRMED TREND",
+    "symbol": "ARBUSDT"
   },
   "TRXUSDT": {
     "entry": 0.2867,
