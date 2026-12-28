@@ -1,16 +1,9 @@
 {
-  "ARBUSDT": {
-    "entry": 0.1081,
-    "score": 81,
-    "sent_at": 1798165523.3128104,
-    "strategy": "CONFIRMED TREND",
-    "symbol": "ARBUSDT"
-  },
-  "TRXUSDT": {
-    "entry": 0.2867,
-    "score": 66,
-    "sent_at": 1798129327.3468235,
+  "USDCUSDT": {
+    "entry": 1.00083,
+    "score": 74,
+    "sent_at": 1798437631.735169,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "TRXUSDT"
+    "symbol": "USDCUSDT"
   }
 }
