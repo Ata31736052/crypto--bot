@@ -1,4 +1,11 @@
 {
+  "TRXUSDT": {
+    "entry": 0.2861,
+    "score": 74,
+    "sent_at": 1798584049.2678168,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "TRXUSDT"
+  },
   "UNIUSDT": {
     "entry": 4.638,
     "score": 80,
