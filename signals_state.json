@@ -1,9 +1,16 @@
 {
-  "USDCUSDT": {
-    "entry": 1.00083,
-    "score": 74,
-    "sent_at": 1798437631.735169,
-    "strategy": "BOTTOM HUNTER",
-    "symbol": "USDCUSDT"
+  "UNIUSDT": {
+    "entry": 4.638,
+    "score": 80,
+    "sent_at": 1798531741.772114,
+    "strategy": "CONFIRMED TREND",
+    "symbol": "UNIUSDT"
+  },
+  "USD1USDT": {
+    "entry": 1.00038,
+    "score": 84,
+    "sent_at": 1798531741.4487584,
+    "strategy": "CONFIRMED TREND",
+    "symbol": "USD1USDT"
   }
 }
