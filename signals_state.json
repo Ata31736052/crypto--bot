@@ -5,5 +5,19 @@
     "sent_at": 1798703601.8271017,
     "strategy": "BOTTOM HUNTER",
     "symbol": "DOGEUSDT"
+  },
+  "USD1USDT": {
+    "entry": 1.00028,
+    "score": 67,
+    "sent_at": 1798756654.5041442,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "USD1USDT"
+  },
+  "USDCUSDT": {
+    "entry": 1.00118,
+    "score": 73,
+    "sent_at": 1798756654.2266972,
+    "strategy": "BOTTOM HUNTER",
+    "symbol": "USDCUSDT"
   }
 }
