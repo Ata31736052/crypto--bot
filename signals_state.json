@@ -1,10 +1,10 @@
 {
-  "DOGEUSDT": {
-    "entry": 0.04826,
-    "score": 67,
-    "sent_at": 1798703601.8271017,
+  "SOLUSDT": {
+    "entry": 60.75,
+    "score": 72,
+    "sent_at": 1798807039.6324046,
     "strategy": "BOTTOM HUNTER",
-    "symbol": "DOGEUSDT"
+    "symbol": "SOLUSDT"
   },
   "USD1USDT": {
     "entry": 1.00028,
